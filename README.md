@@ -4,7 +4,7 @@ Comprehensive GPU specifications database with architecture, manufacturing, API 
 
 **2,824 GPUs** across NVIDIA, AMD, and Intel
 
-Part of [RightNow](https://www.rightnowai.co) — AI-powered code editor for GPU kernel development
+Part of [RightNow AI](https://www.rightnowai.co), a YC-backed GPU research lab.
 
 ## Data
 
