@@ -2,7 +2,7 @@
 
 Comprehensive GPU specifications database with architecture, manufacturing, API support, performance details, and kernel development specs.
 
-**2,824 GPUs** across NVIDIA, AMD, and Intel
+**2,824 GPUs** across NVIDIA, AMD, Intel, Matrox, 3dfx, Sony and XGI
 
 Part of [RightNow AI](https://www.rightnowai.co), a YC-backed GPU research lab.
 
@@ -13,6 +13,10 @@ Part of [RightNow AI](https://www.rightnowai.co), a YC-backed GPU research lab.
 | NVIDIA | 1,286 | [`data/nvidia/all.json`](data/nvidia/all.json) |
 | AMD | 1,292 | [`data/amd/all.json`](data/amd/all.json) |
 | Intel | 180 | [`data/intel/all.json`](data/intel/all.json) |
+| Matrox | 32 | [`data/matrox/all.json`](data/matrox/all.json) |
+| 3dfx | 16 | [`data/3dfx/all.json`](data/3dfx/all.json) |
+| Sony | 9 | [`data/sony/all.json`](data/sony/all.json) |
+| XGI | 9 | [`data/xgi/all.json`](data/xgi/all.json) |
 | **All** | 2,824 | [`data/all-gpus.json`](data/all-gpus.json) |
 
 ## Schema
