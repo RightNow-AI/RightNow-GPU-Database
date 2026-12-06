@@ -17,10 +17,11 @@ Part of [RightNow AI](https://www.rightnowai.co), a YC-backed GPU research lab.
 
 ## Schema
 
-Each GPU contains up to 55 fields:
+Each GPU contains up to 62 fields:
 
 ```json
 {
+  "id": "nvidia-geforce-rtx-4090",
   "name": "GeForce RTX 4090",
   "vendor": "nvidia",
   "manufacturer": "NVIDIA",
@@ -89,6 +90,9 @@ Each GPU contains up to 55 fields:
   "url": "https://www.techpowerup.com/gpu-specs/geforce-rtx-4090.c3889"
 }
 ```
+
+AMD GPUs can also have `computeUnits`, `wavefrontSize`, `ldsPerCU` and
+`maxWorkGroupSize`. Intel GPUs can also have `executionUnits` and `subslices`.
 
 Only populated fields are included — no nulls or zeros.
 
