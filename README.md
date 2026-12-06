@@ -96,13 +96,13 @@ Only populated fields are included — no nulls or zeros.
 
 **Direct URL:**
 ```
-https://raw.githubusercontent.com/RightNowAI/gpu-database/main/data/nvidia/all.json
+https://raw.githubusercontent.com/RightNow-AI/RightNow-GPU-Database/main/data/nvidia/all.json
 ```
 
 **JavaScript:**
 ```javascript
 const gpus = await fetch(
-  'https://raw.githubusercontent.com/RightNowAI/gpu-database/main/data/nvidia/all.json'
+  'https://raw.githubusercontent.com/RightNow-AI/RightNow-GPU-Database/main/data/nvidia/all.json'
 ).then(r => r.json());
 
 const rtx4090 = gpus.find(g => g.name === 'GeForce RTX 4090');
@@ -116,7 +116,7 @@ console.log(rtx4090.coresPerSM);     // 128
 import requests
 
 gpus = requests.get(
-    'https://raw.githubusercontent.com/RightNowAI/gpu-database/main/data/nvidia/all.json'
+    'https://raw.githubusercontent.com/RightNow-AI/RightNow-GPU-Database/main/data/nvidia/all.json'
 ).json()
 
 rtx4090 = next(g for g in gpus if g['name'] == 'GeForce RTX 4090')
